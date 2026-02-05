@@ -1,0 +1,25 @@
+Log analyzer
+
+requisitos: para ejecutar este script necesitas tener el compilador de rust instalado en la maquina
+
+- programa creado en rust para anilizar logs
+- este filtra logs en INFO WARN ERROR UNKNOWN,
+- imprime el total de cada tipo de logs, cada linea de estos, las cuales se pueden filtrar.
+- se pueden filtrar eligiendo un tipo para que se muestre solo las lineas de ese tipo
+- finalmente se puede solicitar un limite de lineas a imprimir
+
+comando de funcionamiento
+
+cargo run -- [file] --level INFO/WARN/ERROR --limit n
+
+[file] = ruta del archivo.log
+n = numero de lineas maximas a imprimir
+
+ejemplos
+
+cargo run -- sample_logs/app.log ( muestra todas las lineas de info/warn/error/unknown)
+
+cargo run -- sample_logs/app.log --level WARN
+
+cargo run -- sample_logs/app.log --level INFO --limit 10
+

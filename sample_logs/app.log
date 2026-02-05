@@ -1,0 +1,20 @@
+2024-06-01 12:00:01 [INFO] Server started on port 8080
+2024-06-01 12:00:05 [INFO] New connection from 192.168.0.10
+2024-06-01 12:01:15 [WARN] High memory usage detected: 85%
+2024-06-01 12:01:45 [INFO] Memory usage back to normal: 60%
+2024-06-01 12:02:30 [ERROR] Failed to connect to database: timeout
+2024-06-01 12:03:00 [INFO] Retrying database connection...
+2024-06-01 12:03:05 [ERROR] Failed to connect to database: authentication error
+2024-06-01 12:04:10 [WARN] Slow response detected for /api/users
+2024-06-01 12:05:00 [INFO] Request handled in 120ms for /api/users
+2024-06-01 12:06:30 [INFO] User john_doe logged in
+2024-06-01 12:07:45 [INFO] User john_doe performed action: CREATE_ORDER
+2024-06-01 12:08:10 [ERROR] Payment gateway returned 500 for order 12345
+2024-06-01 12:09:00 This line has no level and should be counted as unknown
+2024-06-01 12:10:15 [INFO] Server health check OK
+2024-06-01 12:11:20 [WARN] Disk usage at 92%
+2024-06-01 12:12:30 [INFO] Cleanup job started
+2024-06-01 12:13:00 [INFO] Cleanup job finished in 3.2s
+2024-06-01 12:14:45 [ERROR] Unhandled exception in worker thread
+2024-06-01 12:15:30 [INFO] Worker thread restarted successfully
+2024-06-01 12:16:00 Random text without any level tag
